@@ -15,6 +15,7 @@ import PaymentReceiptModal from './components/modals/PaymentReceiptModal';
 import PublicBookingModal from './components/modals/PublicBookingModal';
 import { ConfirmDialog, ToastContainer } from './components/ui/CommonUI';
 
+
 function CaterProShell() {
   const { toasts, dismissToast, confirmState, closeConfirm } = useCaterPro();
 
